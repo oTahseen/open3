@@ -54,7 +54,7 @@ except NotGitRepository:
     gitconfig.set(
         (b"remote", b"origin"),
         b"url",
-        b"https://github.com/otahseen/open2",
+        b"https://github.com/otahseen/open3",
     )
     gitconfig.set(
         (b"remote", b"origin"), b"fetch", b"+refs/heads/*:refs/remotes/origin/*"
