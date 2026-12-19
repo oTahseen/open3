@@ -10,3 +10,9 @@ dulwich==1.2.20
 aiohttp
 aiofiles
 bottle
+
+pySmartDL
+ffmpeg-python
+gemini-webapi
+google-genai
+pytgcalls==3.0.0.dev24

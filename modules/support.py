@@ -67,7 +67,7 @@ async def version(client: Client, message: Message):
         if remote_url.endswith(".git"):
             remote_url = remote_url[:-4]
     except KeyError:
-        remote_url = "https://github.com/The-MoonTg-project/Moon-Userbot"
+        remote_url = "https://github.com/oTahseen/open2"
 
     head_sha = gitrepo.head()
     hexsha = head_sha.decode("utf-8")
